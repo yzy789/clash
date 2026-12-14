@@ -14,3 +14,4 @@ DOMAIN-SUFFIX,store.steampowered.com
 DOMAIN-SUFFIX,steamcommunity.com
 IP-CIDR,95.211.63.68/32,no-resolve
 DOMAIN-SUFFIX,xn--30rs3bu7r87f.com
+ DOMAIN-SUFFIX,cdn.jsdelivr.net
